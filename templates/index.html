@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text-to-X Converter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Text-to-X Converter</h1>
+
+    <div class="container">
+        <!-- Text-to-Speech -->
+        <div class="feature">
+            <h2>Text-to-Speech (gTTS)</h2>
+            <form id="tts-form">
+                <textarea id="tts-text" rows="4" placeholder="Enter text..."></textarea>
+                <button type="submit">Convert to Speech</button>
+            </form>
+            <div id="tts-result"></div>
+        </div>
+
+        <!-- Text-to-Image -->
+        <div class="feature">
+            <h2>Text-to-Image</h2>
+            <form id="tti-form">
+                <textarea id="tti-text" rows="4" placeholder="Enter text..."></textarea>
+                <button type="submit">Convert to Image</button>
+            </form>
+            <div id="tti-result"></div>
+        </div>
+
+        <!-- Text-to-Voice -->
+        <div class="feature">
+            <h2>Text-to-Voice (espeak)</h2>
+            <form id="ttv-form">
+                <textarea id="ttv-text" rows="4" placeholder="Enter text..."></textarea>
+                <button type="submit">Convert to Voice</button>
+            </form>
+            <div id="ttv-result"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
